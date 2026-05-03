@@ -1,9 +1,9 @@
 package main
 
 const (
-	appTitle        = "WindowsUpdateDisabler"
+	appTitle        = "WindowsUpdatePolicyManager"
 	appIconID       = 1
-	windowClassName = "WindowsUpdateDisablerWindow"
+	windowClassName = "WindowsUpdatePolicyManagerWindow"
 	auPolicyPath    = `SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate\AU`
 	ntVersionPath   = `SOFTWARE\Microsoft\Windows NT\CurrentVersion`
 

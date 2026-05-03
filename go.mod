@@ -1,4 +1,4 @@
-module windows-update-disabler
+module windows-update-policy-manager
 
 go 1.25
 

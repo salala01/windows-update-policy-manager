@@ -1,6 +1,6 @@
-# 🛡️ WindowsUpdateDisabler
+# 🛡️ WindowsUpdatePolicyManager
 
-WindowsUpdateDisabler is a lightweight Windows utility for controlling local Windows Update policies on Windows Server and Windows 11.
+WindowsUpdatePolicyManager is a lightweight Windows utility for controlling local Windows Update policies on Windows Server and Windows 11.
 
 It provides a GUI-first workflow for toggling automatic updates, notify-only mode, and automatic restart behavior without disabling or breaking the Windows Update service itself.
 
@@ -44,14 +44,14 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 Run the generated executable:
 
 ```text
-WindowsUpdateDisabler.exe
+WindowsUpdatePolicyManager.exe
 ```
 
 If policy-changing buttons are disabled, use `Restart as Administrator` in the GUI.
 
 ## 🖥️ GUI Usage
 
-Run `WindowsUpdateDisabler.exe` without arguments to open the GUI.
+Run `WindowsUpdatePolicyManager.exe` without arguments to open the GUI.
 
 The main buttons automatically change their labels based on the current policy state.
 
@@ -79,13 +79,13 @@ The application includes command-line commands. The default `build.ps1` output i
 
 ```powershell
 go generate ./...
-go build -o "WindowsUpdateDisabler-cli.exe" .
+go build -o "WindowsUpdatePolicyManager-cli.exe" .
 ```
 
 Usage:
 
 ```text
-WindowsUpdateDisabler-cli.exe [status|disable|enable|notify|disable-notify|disable-reboot|enable-reboot|undo]
+WindowsUpdatePolicyManager-cli.exe [status|disable|enable|notify|disable-notify|disable-reboot|enable-reboot|undo]
 ```
 
 | Command | Aliases | Effect |
@@ -126,7 +126,7 @@ The script runs:
 
 ```powershell
 go generate ./...
-go build -ldflags "-H=windowsgui" -o "WindowsUpdateDisabler.exe" .
+go build -ldflags "-H=windowsgui" -o "WindowsUpdatePolicyManager.exe" .
 ```
 
 The `-H=windowsgui` linker flag prevents the terminal-like console window from opening with the GUI.
@@ -135,7 +135,7 @@ Optional console build for CLI output:
 
 ```powershell
 go generate ./...
-go build -o "WindowsUpdateDisabler-cli.exe" .
+go build -o "WindowsUpdatePolicyManager-cli.exe" .
 ```
 
 ## 🎨 Icon And Resources
@@ -234,7 +234,7 @@ gpupdate /target:computer /force
 Use `Clear Policies` in the GUI or run:
 
 ```powershell
-WindowsUpdateDisabler-cli.exe undo
+WindowsUpdatePolicyManager-cli.exe undo
 ```
 
 This removes only the policy values managed by this tool.
