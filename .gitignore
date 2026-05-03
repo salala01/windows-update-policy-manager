@@ -1,0 +1,22 @@
+# Build outputs
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+dist/
+build/
+
+# Go tooling
+coverage.out
+*.coverprofile
+
+# Local/editor files
+.env
+.env.*
+*.log
+.vscode/
+.idea/
+*.swp
+*.tmp
